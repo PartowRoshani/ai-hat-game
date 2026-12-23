@@ -1,0 +1,18 @@
+test_half_brick_support_immutable_and_turns (__main__.GameTests.test_half_brick_support_immutable_and_turns) ... ok
+test_height_win_pass_and_draw (__main__.GameTests.test_height_win_pass_and_draw) ... ok
+test_inside_capture_rest_and_return (__main__.GameTests.test_inside_capture_rest_and_return) ... ok
+test_minimax_alpha_beta_full_and_cutoff (__main__.GameTests.test_minimax_alpha_beta_full_and_cutoff) ... ok
+test_no_brick_with_owned_hat_has_rest_or_finish (__main__.GameTests.test_no_brick_with_owned_hat_has_rest_or_finish) ... ok
+test_no_return_and_free_on_same_brick (__main__.GameTests.test_no_return_and_free_on_same_brick) ... ok
+test_node_budget_fallback (__main__.GameTests.test_node_budget_fallback) ... ok
+test_own_color_support_option (__main__.GameTests.test_own_color_support_option) ... ok
+test_random_games_terminate_and_keep_invariants (__main__.GameTests.test_random_games_terminate_and_keep_invariants) ... ok
+test_side_capture_matches_height (__main__.GameTests.test_side_capture_matches_height) ... ok
+test_three_hats_including_rest (__main__.GameTests.test_three_hats_including_rest) ... ok
+test_triangular_board_and_random_start (__main__.GameTests.test_triangular_board_and_random_start) ... ok
+test_two_free_hats_and_optional_rule (__main__.GameTests.test_two_free_hats_and_optional_rule) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.978s
+
+OK

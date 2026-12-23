@@ -1,0 +1,30 @@
+{
+  "games": 2000,
+  "seed": 19253,
+  "size": 19,
+  "discarded": 0,
+  "outcomes": {
+    "greedy": 1912,
+    "random": 32,
+    "draw": 56
+  },
+  "training_samples": 15972,
+  "test_samples": 3961,
+  "test_mse": 0.28870280358996786,
+  "feature_names": [
+    "height_difference",
+    "owned_hats_difference",
+    "brick_count_difference",
+    "rest_difference",
+    "closest_free_hat_difference",
+    "mobility_difference"
+  ],
+  "weights": [
+    4.905774862057678,
+    0.5214034115930429,
+    -0.8382281782836891,
+    -0.42846385199753495,
+    0.32648908886026107,
+    -1.613085219284021
+  ]
+}

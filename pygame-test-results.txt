@@ -1,0 +1,6 @@
+test_render_click_worker_compare_and_restart (__main__.PygameTest.test_render_click_worker_compare_and_restart) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.972s
+
+OK
