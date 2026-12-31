@@ -253,8 +253,10 @@ flowchart TD
 ### Clone the Repository
 
 ```bash
-git clone <repository-url>
-cd hat-game
+git clone https://github.com/PartowRoshani/ai-hat-game.git
+cd ai-hat-game
+python -m pip install -r requirements.txt
+python main.py
 ```
 
 ### Create a Virtual Environment
